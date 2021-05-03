@@ -14,14 +14,14 @@
 * After the naming of my input I would like to be able to drag it into the form and drop it, automatically building it into my form
 * I would like to be able to add buttons to my form and have them say whatever I choose.
 
-#Main page/ Form styles
+# Main page/ Form styles
 * After I build my form I would like to be able to style it accordingly 
 * I would like to be able to style my form fully in the GUI 
 * I would like to be able to style my form via dropdowns, sliders, color wheels, and radio buttons 
 * I would like all of the available CSS rules to be available to me
 * I would Like the styles that I apply to be updated real time 
 
-#Main page/ Code spit-out
+# Main page/ Code spit-out
 * After I have built and styled my form I would like to be able to get fully functional HTML and CSS spit back at me on the page
 * I would like the HTML to be formatted for react specifically.
 * I would like there to be a box in witch the HTML is clearly readable and ready for me to use
